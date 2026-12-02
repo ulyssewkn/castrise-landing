@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CastRise · Cette page n’existe pas</title>
+<link rel="icon" href="/png/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/png/icone-180.png">
+<style>
+:root {
+  --fond:#f6f8fc; --carte:#ffffff; --texte:#14161b; --t2:#5d6470; --bord:rgba(20,30,60,.08);
+  --bleu:#1f6fc5; --bleu-haut:#2373c8; --lien:#1a62b0; --sur-bouton:#ffffff;
+  --halo-a:#dcecfb; --halo-b:#e2eefb;
+  --verre:rgba(255,255,255,.62); --verre-bord:rgba(255,255,255,.9);
+  --titre-degrade:linear-gradient(120deg, #1e293b 0%, #1f6fc5 100%);
+  --ombre:0 2px 12px rgba(30,50,90,.08);
+  --chassis:#16181d;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --fond:#0f1319; --carte:#171c24; --texte:#eef1f6; --t2:#9aa3b2; --bord:rgba(255,255,255,.08);
+  --lien:#6fb3ea; --halo-a:#1b2a3d; --halo-b:#1b2d44;
+  --verre:rgba(255,255,255,.07); --verre-bord:rgba(255,255,255,.14);
+  --titre-degrade:linear-gradient(120deg, #e2e8f0 0%, #6fb3ea 100%);
+  --ombre:0 2px 14px rgba(0,0,0,.35); --chassis:#2a2e36;
+} }
+:root[data-theme="dark"] {
+  --fond:#0f1319; --carte:#171c24; --texte:#eef1f6; --t2:#9aa3b2; --bord:rgba(255,255,255,.08);
+  --lien:#6fb3ea; --halo-a:#1b2a3d; --halo-b:#1b2d44;
+  --verre:rgba(255,255,255,.07); --verre-bord:rgba(255,255,255,.14);
+  --titre-degrade:linear-gradient(120deg, #e2e8f0 0%, #6fb3ea 100%);
+  --ombre:0 2px 14px rgba(0,0,0,.35); --chassis:#2a2e36;
+}
+
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+body { margin:0; background:var(--fond); color:var(--texte); font:17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+a { color:inherit; }
+.page { max-width:1080px; margin:0 auto; padding:0 16px; }
+
+.heros { background:radial-gradient(120% 70% at 15% 0%, var(--halo-a) 0%, transparent 60%), radial-gradient(90% 60% at 100% 10%, var(--halo-b) 0%, transparent 60%), var(--fond); }
+nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+.marque { font-weight:700; font-size:18px; letter-spacing:-.01em; display:inline-flex; align-items:center; gap:10px; }
+.marque img { display:block; height:28px; width:auto; }
+.heros-grille { display:grid; gap:36px; padding:28px 0 56px; align-items:center; }
+h1 { font-size:clamp(36px, 7.4vw, 62px); line-height:1.04; letter-spacing:-.028em; margin:0 0 18px; text-wrap:balance; font-weight:800;
+  background:var(--titre-degrade); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.chapeau { font-size:clamp(18px, 2.4vw, 21px); color:var(--t2); margin:0 0 26px; max-width:32em; text-wrap:pretty; }
+.lien-prix { display:inline-flex; align-items:center; min-height:44px; font-size:16px; font-weight:600; color:var(--lien); text-underline-offset:3px; }
+.lien-prix:focus-visible, .outils:focus-visible { outline:3px solid var(--bleu); outline-offset:3px; }
+</style>
+</head>
+<body>
+
+<header class="heros">
+  <div class="page">
+    <nav><span class="marque"><picture><source srcset="/png/monogramme-blanc.png" media="(prefers-color-scheme: dark)"><img src="/png/monogramme-nuit.png" alt="" width="41" height="28"></picture>CastRise</span></nav>
+    <div class="heros-grille">
+      <div>
+        <h1>Cette page n’existe pas.</h1>
+        <p class="chapeau"><a class="lien-prix" href="/">Reviens à l’accueil de CastRise</a>.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+</body>
+</html>
